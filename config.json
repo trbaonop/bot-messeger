@@ -1,0 +1,51 @@
+{
+  "botName": "MessBot",
+  "prefix": "/",
+  "admins": ["61597105213438"],
+  "fcaPackage": "@dongdev/fca-unofficial",
+
+  "welcome": {
+    "enabled": true
+  },
+
+  "antiSpam": {
+    "defaultOn": true,
+    "maxMessages": 6,
+    "windowSeconds": 5,
+    "maxWarnings": 3,
+    "kick": true
+  },
+
+  "badWords": {
+    "defaultOn": true,
+    "list": ["đm", "dm", "vcl", "vl", "đéo", "địt", "lồn", "cặc"],
+    "maxWarnings": 3,
+    "kick": true
+  },
+
+  "economy": {
+    "startMoney": 0,
+    "daily": 500,
+    "workMin": 50,
+    "workMax": 150,
+    "workCooldownMinutes": 30
+  },
+
+  "autoUnsend": {
+    "enabled": true,
+    "seconds": 25,
+    "commands": ["help", "daily", "lamviec", "money", "bank", "pay", "shop", "ban", "daovang", "cauca", "cuop", "taixiu", "check"]
+  },
+
+  "download": {
+    "maxUploadMB": 25,
+    "ytdlpPath": "yt-dlp",
+    "autoTikTok": false
+  },
+
+  "rateLimit": {
+    "sendDelayMs": 600,
+    "userCooldownMs": 1500,
+    "maxQueueSize": 50
+  }
+}
